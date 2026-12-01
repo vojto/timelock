@@ -3,6 +3,8 @@
 A Chrome extension that limits how often you visit social networks.
 Example: two sessions a day, 15 minutes each.
 
+![x.com locked until 08:00, with the Timelock side panel open](docs/screenshot.webp)
+
 ## How it works
 
 - You pick the sites to lock and the reset times, like 08:00 and 12:00.
